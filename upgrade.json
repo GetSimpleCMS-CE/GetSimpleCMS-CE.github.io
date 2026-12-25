@@ -7,8 +7,8 @@
 		"info": "Update GS install to current stable version.",
 		"author": "CE Team",
 		
-		"version": "3.3.23.1",
-		"lastupdate": "2026.12.16",
+		"version": "3.3.23.2",
+		"lastupdate": "2026.12.25",
 		
 		"new": "<br><b><a href='https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress/wiki' target='_blank'>SimplePress</a> Plugin</b>: WordPress-inspired administration theme, dashboard and secure admin toolkit. <br><a href='https://github.com/GetSimpleCMS-CE-plugins/plugin-Dashboard/wiki' target='_blank'>Dashboard</a> Plugin: Customizable admin dashboard shown after login. <br><a href='https://github.com/GetSimpleCMS-CE-plugins/plugin-GS_Config_GUI/wiki' target='_blank'>GS Config GUI</a> Plugin: Visual editor for gsconfig.php configuration settings. <br>SVG support for Uploads & Filebrowser. <br>Admin Page Sorting. <br>Update plugins directly from Plugins Tab. <br>Added Twig support to theme editor. <br>New theme functions (<a href='https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Tags#new-theme-functions-v34' target='_blank'>wiki</a>). <br>Single-use password reset token. <br>Added SMTP option for outgoing emails. <br><br>",
 		"updates": "<br>Plugin - Massive Admin v6.x. <br>Plugin - UpdateCE. <br>View Sitemap UI. <br>Health Check. <br>Sitemap UI. <br><br>",
@@ -18,7 +18,7 @@
 		"info_url": "https://getsimplecms-ce.github.io/upgrade-info.html",
 		
 		"repo": "https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE",
-		"url":  "https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE/archive/refs/heads/3.3.23.1.zip"
+		"url":  "https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE/archive/refs/heads/3.3.23.2.zip"
 	}
 	
 ]
